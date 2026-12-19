@@ -190,6 +190,31 @@ const lessonL9 = {
   ]
 };
 
+const lessonL10 = {
+  id: 'l10',
+  title: '六年級國語 L10',
+  words: [
+    {char:'亦',terms:[['亦然','也是這樣、同樣如此。'],['亦即','也就是、即為。'],['亦或','或是、或者。'],['亦師亦友','既是敬重的師長，也是親近的朋友。'],['亦步亦趨','比喻事事模仿跟隨他人，缺乏自己的主見。'],['人云亦云','別人怎麼說，自己也跟著怎麼說。形容沒有獨立思考能力與主見，只會盲目附和。']]},
+    {char:'傾',terms:[['傾斜','偏向一側、不垂直平整。'],['傾聽','細心專注地聆聽。'],['傾瀉','液體或光線如瀑布般大量急速流下。'],['傾訴','毫無保留地把內心想法與情感說出來。'],['傾囊相授','把袋子裡所有的東西都倒出來交給別人。比喻將畢生所學毫無保留地傳授給他人。']]},
+    {char:'頃',terms:[['頃刻','極短的時間、一眨眼的功夫。'],['公頃','公制面積單位，一公頃等於一萬平方公尺。'],['俄頃','很短的時間、轉眼之間。'],['碧波萬頃','碧綠清澈的水波綿延萬頃。形容湖泊或海洋水勢極為廣大遼闊、清澈動人。']]},
+    {char:'猶',terms:[['猶豫','拿不定主意、遲疑不決。'],['猶如','好像、如同。'],['猶疑','懷疑不定、心存猶豫。'],['記憶猶新','過去經歷過的事情，至今在記憶中依然清晰，就像剛發生過一樣。']]},
+    {char:'墊',terms:[['墊底','在比賽或排名中位居最後一名。'],['墊付','暫時替別人代為支付款項。'],['鋪墊','寫作時為了引出主要情節或高潮而預先作的伏筆與襯托。'],['墊檔','填補節目或活動之間的空缺時段。']]},
+    {char:'舀',terms:[['舀水','用瓢或杓子盛水。'],['舀子','用來汲水或盛湯的長柄器具。'],['舀取','用杓子等器具盛取液體或穀物。'],['舀湯盛飯','用杓子舀湯、用飯匙盛飯。形容細心張羅三餐、體貼照顧家人的溫馨日常畫面。']]},
+    {char:'複',terms:[['複選','從多個選項中選出一個以上的答案。'],['複習','再次溫習已經學過的課業內容。'],['重複','同樣的事物或動作再次出現。'],['繁複','繁雜重複、花樣眾多。'],['錯綜複雜','形容頭緒紛亂、線索交錯重疊，情況非常複雜難以理清。']]},
+    {char:'蕩',terms:[['坦蕩','胸懷寬廣平坦，光明磊落不藏私心。'],['動蕩','動搖不安、局勢不穩定。'],['掃蕩','徹底清除、消滅殘餘勢力。'],['浩蕩','水勢廣大或隊伍氣勢雄偉盛大。'],['蕩然無存','原有的事物完全毀損、消失殆盡的樣子。'],['浩浩蕩蕩','原形容水勢廣大壯闊，後多用來形容隊伍龐大、氣勢雄偉壯觀。']]},
+    {char:'勾',terms:[['勾勒','用簡潔的線條畫出輪廓，或用精練文字概述輪廓。'],['勾（ㄍㄡˋ）當','事情、行徑，今多指見不得人的壞事。'],['勾選','用打勾符號圈選出項目。'],['勾結','為了不良目的而暗中互相串通。'],['一筆勾銷','用筆一劃全部抹掉。比喻把過去的恩怨、帳目或過錯全部取消，不再追究。']]},
+    {char:'篇',terms:[['篇章','文章的結構與段落，泛指書文著作。'],['篇幅','文章的長短或報刊版面的大小空間。'],['詩篇','詩歌作品，也用來比喻優美動人的事蹟。'],['千篇一律','一千篇文章都是同一個格式。比喻事物或作品呆板單調、缺乏變化與創意。']]},
+    {char:'鉅',terms:[['鉅款','數目非常龐大的金錢款項。'],['鉅著','篇幅宏大且極具價值的著名著作。'],['艱鉅','極為艱難且任務繁重。'],['鉅額','非常龐大的數額。'],['鉅細靡遺','無論大事或小細節都沒有遺漏。形容做事或敘述非常仔細周密。']]},
+    {char:'靡',terms:[['風靡','草木隨風傾倒，比喻事物極為流行、轟動一時。'],['奢靡','奢侈華麗、揮霍不知節制。'],['委靡','精神頹喪、消沉不振作。'],['靡（ㄇㄧˊ）費','過度消耗、浪費財物。'],['所向披靡','大軍所到之處，敵人像草木遇風般紛紛倒下。比喻力量強大，無往不勝。']]},
+    {char:'嘖',terms:[['嘖嘖','模擬咂嘴發出讚嘆、驚奇的聲音，或形容蟲鳥鳴叫。'],['嘖有煩言','眾人議論紛紛，充滿許多怨言與不滿。'],['嘖嘖稱奇','不停地發出讚嘆的聲音，稱讚事物非常奇妙精彩。']]},
+    {char:'述',terms:[['敘述','有條理地將事情的經過說出來或寫出來。'],['描述','用生動的語言或文字刻畫人、事、物的樣貌。'],['詳述','詳細具體地說明經過。'],['闡述','深入詳盡地解釋說明道理。'],['述而不作','只整理闡述前人的學說思想，而不自行創作新說。原指孔子謙稱自己致力於傳承古籍文化。']]},
+    {char:'鑼',terms:[['鑼鼓','銅鑼與鼓的合稱，常用於節慶與傳統戲劇伴奏。'],['開鑼','戲曲或慶典活動敲響鑼聲，表示正式開始。'],['緊鑼密鼓','戲劇開場前鑼鼓聲敲得既急促又密集。比喻正式活動展開前緊張而密集的籌備工作。']]},
+    {char:'俐',terms:[['乾淨俐落','形容做事迅速爽快、條理分明，絕不拖延。'],['伶俐','聰明機靈、口齒清楚靈活。'],['聰明伶俐','形容人天資聰穎、反應機靈敏捷。'],['伶牙俐齒','形容口才極佳，說話流利敏捷、機智動聽。']]},
+    {char:'詫',terms:[['詫異','感到十分驚訝與奇怪。'],['詫嘆','驚訝讚嘆。'],['詫怪','驚訝而覺得奇特古怪。'],['詫為奇觀','感到非常驚訝，認為是難得一見的奇特景觀。']]},
+    {char:'莫',terms:[['莫非','副詞，表示揣測或反問，意為「難道不是」。'],['莫逆之交','心意相投的朋友。'],['莫測','無法預測、深奧難以捉摸。'],['莫名','無法用言語形容或說不出緣由。'],['莫（ㄇㄨˋ）春','春季的末尾，即農曆三月，同「暮春」。'],['愛莫能助','指內心雖然同情，想要幫助卻無能為力。']]}
+  ]
+};
+
 const defaultLesson = lessonL3;
 
 const defaultLessons = {
@@ -199,7 +224,8 @@ const defaultLessons = {
   [lessonL6.id]: lessonL6,
   [lessonL7.id]: lessonL7,
   [lessonL8.id]: lessonL8,
-  [lessonL9.id]: lessonL9
+  [lessonL9.id]: lessonL9,
+  [lessonL10.id]: lessonL10
 };
 
 const IGNORED_LESSON_IDS = new Set(['l2', 'lesson_1790952296280', 'lesson_1792418522445']);
@@ -229,6 +255,7 @@ function getStoredLessons() {
   result[lessonL7.id] = lessonL7;
   result[lessonL8.id] = lessonL8;
   result[lessonL9.id] = lessonL9;
+  result[lessonL10.id] = lessonL10;
   return result;
 }
 
@@ -242,7 +269,7 @@ function baseState() {
   return {
     command: 'waiting',
     groupCount: DEFAULT_GROUPS,
-    currentLessonId: 'l9',
+    currentLessonId: 'l10',
     wordIndex: 0,
     duration: 60,
     endsAt: null,
@@ -253,7 +280,7 @@ function baseState() {
       enabled: true,
       startTime: "08:00",
       endTime: "17:00",
-      allowedLessons: ["l9", "l8", "l7", "l6", "l5", "l4", "l3"]
+      allowedLessons: ["l10", "l9", "l8", "l7", "l6", "l5", "l4", "l3"]
     },
     selfPracticeRecords: {},
     updatedAt: Date.now()
@@ -284,7 +311,7 @@ function write(next) {
   runTransaction(roomRef, current => {
     const prior = current || baseState();
     const shouldClearAnswers = (next.command === 'waiting' || next.command === 'stopped' || (next.command === 'playing' && Object.keys(next.answers || {}).length === 0)) && Object.keys(next.answers || {}).length === 0;
-    const mergedLessons = { ...getStoredLessons(), ...(prior.lessons || {}), ...(next.lessons || {}), [lessonL3.id]: lessonL3, [lessonL4.id]: lessonL4, [lessonL5.id]: lessonL5, [lessonL6.id]: lessonL6, [lessonL7.id]: lessonL7, [lessonL8.id]: lessonL8, [lessonL9.id]: lessonL9 };
+    const mergedLessons = { ...getStoredLessons(), ...(prior.lessons || {}), ...(next.lessons || {}), [lessonL3.id]: lessonL3, [lessonL4.id]: lessonL4, [lessonL5.id]: lessonL5, [lessonL6.id]: lessonL6, [lessonL7.id]: lessonL7, [lessonL8.id]: lessonL8, [lessonL9.id]: lessonL9, [lessonL10.id]: lessonL10 };
     IGNORED_LESSON_IDS.forEach(id => delete mergedLessons[id]);
     return {
       ...prior,
@@ -315,7 +342,7 @@ onValue(roomRef, snapshot => {
       validServer[item.id] = item;
     }
   });
-  const allLessons = { ...localLessons, ...validServer, [lessonL3.id]: lessonL3, [lessonL4.id]: lessonL4, [lessonL5.id]: lessonL5, [lessonL6.id]: lessonL6, [lessonL7.id]: lessonL7, [lessonL8.id]: lessonL8, [lessonL9.id]: lessonL9 };
+  const allLessons = { ...localLessons, ...validServer, [lessonL3.id]: lessonL3, [lessonL4.id]: lessonL4, [lessonL5.id]: lessonL5, [lessonL6.id]: lessonL6, [lessonL7.id]: lessonL7, [lessonL8.id]: lessonL8, [lessonL9.id]: lessonL9, [lessonL10.id]: lessonL10 };
   IGNORED_LESSON_IDS.forEach(id => delete allLessons[id]);
   saveStoredLessons(allLessons);
   roomState = { ...baseState(), ...val, lessons: allLessons };
@@ -377,16 +404,17 @@ function getAllLessons(state) {
   validMap[lessonL7.id] = lessonL7;
   validMap[lessonL8.id] = lessonL8;
   validMap[lessonL9.id] = lessonL9;
+  validMap[lessonL10.id] = lessonL10;
 
   const list = Object.values(validMap);
-  return list.length ? list : [lessonL3, lessonL4, lessonL5, lessonL6, lessonL7, lessonL8, lessonL9];
+  return list.length ? list : [lessonL3, lessonL4, lessonL5, lessonL6, lessonL7, lessonL8, lessonL9, lessonL10];
 }
 
 function getActiveLesson(state) {
   const s = state || read();
   const all = getAllLessons(s);
   const targetId = s?.currentLessonId;
-  return all.find(l => l.id === targetId) || all.find(l => l.id === 'l9') || all.find(l => l.id === 'l8') || all.find(l => l.id === 'l7') || all.find(l => l.id === 'l6') || all.find(l => l.id === 'l5') || all.find(l => l.id === 'l4') || all.find(l => l.id === 'l3') || all[0] || lessonL9;
+  return all.find(l => l.id === targetId) || all.find(l => l.id === 'l10') || all.find(l => l.id === 'l9') || all.find(l => l.id === 'l8') || all.find(l => l.id === 'l7') || all.find(l => l.id === 'l6') || all.find(l => l.id === 'l5') || all.find(l => l.id === 'l4') || all.find(l => l.id === 'l3') || all[0] || lessonL10;
 }
 
 function activeWord(state) {
@@ -1008,7 +1036,7 @@ function teacherApp() {
 
   function renderSelfPracticeConfigInputs() {
     const s = read();
-    const cfg = s.selfPracticeConfig || { enabled: true, startTime: '08:00', endTime: '17:00', allowedLessons: ['l9', 'l8', 'l7', 'l6', 'l5', 'l4', 'l3'] };
+    const cfg = s.selfPracticeConfig || { enabled: true, startTime: '08:00', endTime: '17:00', allowedLessons: ['l10', 'l9', 'l8', 'l7', 'l6', 'l5', 'l4', 'l3'] };
     if (selfPracticeEnabled) selfPracticeEnabled.value = String(cfg.enabled !== false);
     if (selfPracticeStartTime && document.activeElement !== selfPracticeStartTime) selfPracticeStartTime.value = cfg.startTime || '08:00';
     if (selfPracticeEndTime && document.activeElement !== selfPracticeEndTime) selfPracticeEndTime.value = cfg.endTime || '17:00';
@@ -1535,7 +1563,7 @@ function studentApp() {
 
 function practiceApp() {
   let profile = JSON.parse(localStorage.getItem('vocab-self-profile')) || null;
-  let activeLessonId = 'l9';
+  let activeLessonId = 'l10';
   let activeWordIndex = 0;
   let selected = null;
   let termOrder = [];
@@ -1607,7 +1635,7 @@ function practiceApp() {
 
   function render() {
     const s = read();
-    const cfg = s.selfPracticeConfig || { enabled: true, startTime: '08:00', endTime: '17:00', allowedLessons: ['l9', 'l8', 'l7', 'l6', 'l5', 'l4', 'l3'] };
+    const cfg = s.selfPracticeConfig || { enabled: true, startTime: '08:00', endTime: '17:00', allowedLessons: ['l10', 'l9', 'l8', 'l7', 'l6', 'l5', 'l4', 'l3'] };
 
     const timeStatusEl = document.querySelector('#timeWindowStatus');
     const now = new Date();
